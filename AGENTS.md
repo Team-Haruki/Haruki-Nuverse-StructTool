@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Guidance for coding agents and contributors working in this repository. This file is the single source of truth; `CLAUDE.md` only points here.
+Guidance for coding agents and contributors working in this repository. This file is the single source of truth; `CLAUDE.md` only imports it.
 
 ## Purpose
 
